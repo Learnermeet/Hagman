@@ -51,4 +51,4 @@ Make sure the assets/ folder contains all hangman images (hangman0.jpg … hangm
 If you rename files, update the file paths in the code accordingly.
 ---
 
-Made with ❤️ using Python and Pygame
+# Made with ❤️ using Python and Pygame
